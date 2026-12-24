@@ -145,3 +145,22 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
   Original German scripts, study-checked with caveats.
   No perfume brands or product recommendations in our
   versions (channel rule: no brands).
+
+## Reference channel: @backfreeoffice (added 2026-12-24)
+- Med: this should be for @kopf.undpsyche, the page and
+  what it posts.
+- Checked 2026-12-24: "BackFreeOffice | Desk Life Fixes",
+  about 9,403 followers. Example reel
+  https://www.instagram.com/reel/DhV79uaNJlL/ (about 1,432
+  views): dual-monitor setup tips.
+- Top recent topics: two screens and neck position (about
+  1,433,919 views), window layout test (about 45k), curved
+  monitors (about 21k), desk/chair starting points (about
+  18k), leaning in to read (about 11k), monitor arm vs stand
+  (about 9k), chair buying checks (about 7k).
+- Pillar for us: desk, focus and body at work - how your
+  workspace affects concentration, neck, eyes and stress.
+  Original German scripts, ergonomic guidance checked
+  against sources, educational only, no medical advice.
+  Note: overlaps the separate Rücken und Haltung channel;
+  Med assigned this reference to Kopf und Psyche.
