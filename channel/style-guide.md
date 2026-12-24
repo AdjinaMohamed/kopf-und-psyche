@@ -54,3 +54,13 @@ Reference @kallawaymarketing. Every script/video hook:
 1. Context immediately (spoken + visual + on-screen text).
 2. Lean: proof, pain point/benefit, or shocking detail.
 3. Contrarian snapback: opposite direction to expectation.
+
+## Storytelling: dopamine loop (Med, 2026-12-25)
+Reference @many.talks.biz reel
+https://www.instagram.com/reel/Dgh0T2_KxNa/ (about 467,504
+views when checked). Every script runs the loop:
+1. Stakes: character to root for, something at risk, urgency.
+2. Big question: enough context that a question pops up.
+3. Head fake: expect A, snap to B (contrarian snapback).
+4. Re-hook: open the next loop as the last one closes.
+Good stories run one loop, great stories chain loops.
