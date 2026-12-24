@@ -51,3 +51,14 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
   about 5.28M views when checked 2026-12-24. Studies cited there to
   verify before scripting: Hudson et al. 2019; Haehner et al. 2024;
   Zatorre et al. 2012; Wadlinger & Isaacowitz 2008; Kini et al. 2016.
+
+## Topic notes from Med (2026-12-24)
+- Topic 1 (own name / cocktail-party effect): soften hook, many
+  people do not notice their name.
+- Topic 2 (return trip feels shorter): check van de Ven et al.
+  (2011); cause is wrong expectations, not familiarity.
+- Topic 3 (doorway effect): skip, already have this video.
+- Topic 4 (others' errors): check whether "actor-observer bias"
+  is the correct term.
+- Topic 5 (planning fallacy): written first, Buehler, Griffin &
+  Ross (1994), hook "Morgen schaffst du alles. Sagt dein Gehirn."
