@@ -106,3 +106,22 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
   not only that video. Full scan and analysis saved in
   channel/sucespire-reference.md. Daily riddle now also uses
   classic logic puzzles retold originally, family-friendly.
+
+## Reference channel: @practical.psychology (added 2026-12-24)
+- Med: take this channel and its content into consideration.
+- Checked 2026-12-24: about 1,361,603 followers. Example reel
+  https://www.instagram.com/reel/DhTcv07yC--/ (about 24,811
+  views in the post lookup; a similar title shows about
+  122,537 views in the recent-posts scan).
+- Top recent topics by views: attraction tricks and types
+  (about 375k, 277k, 273k, 223k), "at 30 it's too late"
+  (about 230k), friendship between men and women (about
+  207k), signs someone is into you (about 179k), choice
+  architecture / 3 sizes (about 140k), discipline rule
+  (about 79k), disadvantage of intelligent people (about 63k).
+- Pillar for us: relationships, attraction and social
+  psychology topics in German, original scripts, claims
+  checked against studies. Take the topic areas and hook
+  energy, NOT the demeaning or exaggerated framing
+  (no "ugly", no gender stereotypes presented as facts,
+  no invented percentages).
