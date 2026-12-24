@@ -102,3 +102,7 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
 - Pillar variant for us: original German "watch closely"
   tracking riddles in our bear format (follow the ball, the
   card, the cup). Invent our own setups; never copy theirs.
+- Update 2026-12-24: Med said all of @sucespire's posts count,
+  not only that video. Full scan and analysis saved in
+  channel/sucespire-reference.md. Daily riddle now also uses
+  classic logic puzzles retold originally, family-friendly.
