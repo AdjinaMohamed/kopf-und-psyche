@@ -55,10 +55,13 @@ Everything you need is in this repo: AdjinaMohamed/kopf-und-psyche.
    music matching MUSIK, scenes from BILDER in the named
    style, hook in the first 2-3 seconds, never reveal a
    riddle LOESUNG.
-4. Export drafts to editor/done/ as draft-v1.mp4 plus
-   edit-notes.md, check the file yourself, show Med, apply
-   edits as draft-v2, draft-v3.
-5. Post approved finals on schedule (Europe/Berlin):
+4. Export to editor/done/, check the file yourself
+   (audio, subtitles, length, hook), then post directly
+   to the social media platforms WITHOUT waiting for
+   Med's approval. Med authorised direct posting on
+   2026-12-24. Only stop and ask Med if something is
+   broken, unclear, or a claim looks wrong.
+5. Post on schedule (Europe/Berlin):
    Month 1: 3/day (12:00 psychology, 17:00 riddle,
    20:00 metaphor). Month 2: 2/day (12:00 psychology or
    metaphor alternating, 19:00 riddle). From month 3:
