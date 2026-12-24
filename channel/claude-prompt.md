@@ -55,20 +55,23 @@ the same script twice; check published/ first.
 - Hashtags: #psychologie #kopfundpsyche plus 3-5 fitting
   German tags for the topic. No English hashtag spam.
 
-## TikTok versions
-- Also make a TikTok version of every video, saved under
-  tiktok/videos/<script-folder>/. Same video, but 65-90
-  seconds (Creator Rewards needs over 1 minute): slower
-  pacing, pause before the key moment, and end with the
-  spoken + on-screen line "Willst du uns wiedersehen? Dann
-  abonniere unsere Seite." See tiktok/README.md.
-- Upload natively to TikTok @kopf.undpsyche, no Instagram
-  watermark, original or TikTok-licensed audio only.
+## TikTok and YouTube versions
+- Also make a long version of every video for TikTok and
+  YouTube Shorts, saved under tiktok/videos/<script-folder>/.
+  Same video, but 65-90 seconds (TikTok Creator Rewards
+  needs over 1 minute; YouTube Shorts allows up to 3
+  minutes): slower pacing, pause before the key moment,
+  and end with the spoken + on-screen line "Willst du uns
+  wiedersehen? Dann abonniere unsere Seite." See
+  tiktok/README.md.
+- Upload natively to TikTok @kopf.undpsyche and YouTube
+  @kopf.undpsyche, no Instagram watermark, original or
+  platform-licensed audio only.
 
 ## Posting rules
 - Post to Instagram @kopf.undpsyche, the matching Facebook
-  page and TikTok @kopf.undpsyche only. Never to any
-  personal account.
+  page, TikTok @kopf.undpsyche and YouTube @kopf.undpsyche
+  only. Never to any personal account.
 - After posting, save the video, cover and caption under
   videos/<script-folder>/ and add a line to
   published/log.md: date, time, script path, Instagram link,
