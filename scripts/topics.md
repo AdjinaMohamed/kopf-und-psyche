@@ -7,6 +7,7 @@ or ending. Always record the full file path of each new script.
 | --- | --- | --- | --- |
 | (before 2026-12-24) | Doorway effect | - | - |
 | 2026-12-24 | Planning fallacy (Planungsfehler) | Morgen schaffst du alles. Sagt dein Gehirn. | scripts/2026-12-24-planungsfehler/brief.md |
+| 2026-12-24 | Riddle: stolen book in the library | Um Mitternacht verschwand ein seltenes Buch. | scripts/2026-12-24-raetsel-bibliothek/brief.md |
 
 ## Queue
 1. Cocktail party effect - many people do NOT notice their name,
