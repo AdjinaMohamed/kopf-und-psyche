@@ -40,3 +40,18 @@ Relevant for Kopf und Psyche: Agent Reach for reference
 research, Higgsfield MCP for avatar/video editing, Ponytail
 for token savings. Med to decide what to install; nothing
 without Med's explicit approval.
+
+## Triple Hook Method (from Med, 2026-12-24)
+Med shared this reel for you:
+https://www.instagram.com/reel/De_5mQ0R8PE/
+(@kallawaymarketing, about 1,838,369 views when checked)
+How to write a hook that is hard to skip:
+1. Context - first line immediately establishes what the
+   video is about (audio, visuals, on-screen text).
+   Delaying context raises skip rate sharply.
+2. Lean - make viewers curious: proof/stat, a pain point
+   or benefit, or something shocking/unexpected.
+3. Contrarian Snapback - lean them toward one expectation,
+   then snap in the opposite direction.
+Apply to every Kopf und Psyche video: hook in the first
+2-3 seconds must carry context + lean + snapback.

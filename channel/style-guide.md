@@ -48,3 +48,9 @@ views when checked). Apply to Kopf und Psyche:
    Creator Rewards (see tiktok/README.md).
 4. No B-roll-only videos: always voiceover narration with
    the bear presenting.
+
+## Hook formula: Triple Hook (Med, 2026-12-24)
+Reference @kallawaymarketing. Every script/video hook:
+1. Context immediately (spoken + visual + on-screen text).
+2. Lean: proof, pain point/benefit, or shocking detail.
+3. Contrarian snapback: opposite direction to expectation.
