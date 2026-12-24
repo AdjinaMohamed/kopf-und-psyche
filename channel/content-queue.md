@@ -164,3 +164,19 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
   against sources, educational only, no medical advice.
   Note: overlaps the separate Rücken und Haltung channel;
   Med assigned this reference to Kopf und Psyche.
+
+## Reference channel: @zhscience (added 2026-12-24)
+- Med: this also belongs to @kopf.undpsyche.
+- Checked 2026-12-24: about 3,756 followers, 11 reels
+  returned. Example reel
+  https://www.instagram.com/reel/DfbCFfAIQj1/ (about
+  3,356,440 views): why your leg bounces when you sit -
+  body/brain explainer with named study sources in caption.
+- Other topics: vape vs cigarette (about 1.21M), foot-circle
+  coordination trick (about 224k), keyboard letter order
+  (about 220k), naps and pilots (about 68k), counting on
+  fingers (about 5k). Politics/news posts excluded for us.
+- Pillar for us: body and brain everyday science - why your
+  body does what it does (fidgeting, yawning, goosebumps,
+  blinking, hiccups). Original German scripts, every claim
+  checked, sources named in caption, no medical advice.
