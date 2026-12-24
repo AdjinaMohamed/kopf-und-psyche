@@ -200,3 +200,20 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
   people..." recognition hooks, gentle explanation, one
   small practical tip. Original German scripts, claims
   checked, no diagnosis.
+
+## Reference channel: @expandfactoragency (added 2026-12-24)
+- Med: this is for @kopf.undpsyche.
+- Checked 2026-12-24: about 6,699 followers, marketing
+  psychology. Example reel
+  https://www.instagram.com/reel/Dfu0hUYMNAG/ (about
+  830,606 views): compromise effect - three sizes, most
+  people pick the middle.
+- Other topics: ride-app map psychology (about 71k),
+  reciprocity / mint with the bill, cheap food after
+  checkout, small first request (foot-in-the-door).
+- Pillar for us: consumer and marketing psychology - how
+  prices, choices and design steer decisions, explained so
+  viewers spot it in daily life. Original German scripts,
+  effects checked against studies, generic examples only
+  (no brand names, channel rule), no manipulation advice
+  for sellers; viewer-protection angle.
