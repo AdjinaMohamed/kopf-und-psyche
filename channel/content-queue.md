@@ -62,3 +62,9 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
   is the correct term.
 - Topic 5 (planning fallacy): written first, Buehler, Griffin &
   Ross (1994), hook "Morgen schaffst du alles. Sagt dein Gehirn."
+- @moonshotmotion - motivation pillar for @kopf.und.psyche (added
+  2026-12-24): short animated motivational metaphors about discipline
+  and consistency. Example: 100 strikes on a stone with no visible
+  crack, the 101st finishes what the first 100 started; about 12.2M
+  views when checked. Take the type of content only; write original
+  metaphors and scripts in German, do not copy scenes or text.
