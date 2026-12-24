@@ -68,3 +68,17 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
   crack, the 101st finishes what the first 100 started; about 12.2M
   views when checked. Take the type of content only; write original
   metaphors and scripts in German, do not copy scenes or text.
+
+## Reference channel: @tikothinks (added 2026-12-24)
+- Med: this channel's content should also be taken into
+  consideration to create videos for @kopf.undpsyche.
+- Example reel https://www.instagram.com/reel/Dg3VBPnS8Lk/
+  (about 1,050,469 views, 32,345 likes when checked): short
+  mystery/riddle story - a scene, several suspects, one alibi
+  that does not add up, viewers guess in the comments, follow
+  for tomorrow's mystery.
+- Pillar for us: original German riddle/brain-teaser stories in
+  the same bear-narrator format. Invent our own scenes, suspects
+  and solutions; never copy their stories or text. End with the
+  question and invite comments; reveal the solution in the next
+  video or pinned comment.
