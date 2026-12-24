@@ -82,3 +82,13 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
   and solutions; never copy their stories or text. End with the
   question and invite comments; reveal the solution in the next
   video or pinned comment.
+
+## Reference channel: @neuronvisuals (added 2026-12-24)
+- Med: this channel should also be taken into consideration.
+- Example reel https://www.instagram.com/reel/DeQiTowR0af/
+  (about 57,270,648 views, 1,513,181 likes when checked):
+  very short animated motivational metaphor with one memorable
+  line (in that example, about not just going with the flow).
+- Pillar for us: original German one-line metaphors with simple
+  animation in our bear format. Invent our own images and lines;
+  never copy their text, scenes or animations.
