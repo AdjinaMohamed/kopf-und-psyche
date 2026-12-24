@@ -33,3 +33,18 @@ each time a script or video is created.
   top of BILDER, e.g. "Stil: Flat Vector".
 - Original artwork only. The reference is for style direction,
   never copy its scenes, character or text.
+
+## Algorithm notes (Med, 2026-12-24)
+Reference: @artgrowthclub reel
+https://www.instagram.com/reel/Ddv031yRAU8/ (about 4,348,029
+views when checked). Apply to Kopf und Psyche:
+1. Hashtags are weak now: put relevant German keywords in
+   the spoken script, on-screen text and caption instead.
+   Keep at most 3-5 hashtags.
+2. Optimise for average watch time, not raw views: hook in
+   2 seconds, no dead seconds, loop-friendly ending.
+3. Instagram/Facebook reels: 15-30 seconds is the sweet
+   spot. TikTok/YouTube versions stay 65-90 seconds for
+   Creator Rewards (see tiktok/README.md).
+4. No B-roll-only videos: always voiceover narration with
+   the bear presenting.

@@ -29,7 +29,7 @@ the same script twice; check published/ first.
 
 ## How to make each video
 1. Read the brief.md and channel/style-guide.md.
-2. Vertical 9:16, 1080x1920, 30-45 seconds.
+2. Vertical 9:16, 1080x1920, 15-30 seconds for Instagram/Facebook (algorithm sweet spot); optimise for average watch time, no dead seconds.
 3. Bear narrator (flat vector, orange scarf) presenting;
    captions in Poppins popping in phrase by phrase, synced
    to the voiceover, exactly the SKRIPT text.
@@ -52,8 +52,12 @@ the same script twice; check published/ first.
   year and link.
 - Riddle: "Schreib deine Antwort in die Kommentare 👇"
   (solution later as pinned comment, never in the caption).
-- Hashtags: #psychologie #kopfundpsyche plus 3-5 fitting
-  German tags for the topic. No English hashtag spam.
+- Keywords over hashtags: put relevant German keywords in
+  the caption text, on-screen text and spoken script.
+  At most 3-5 hashtags: #psychologie #kopfundpsyche plus
+  fitting German tags. No hashtag spam.
+- Always voiceover narration with the bear presenting;
+  never B-roll-only videos.
 
 ## TikTok and YouTube versions
 - Also make a long version of every video for TikTok and
