@@ -1,12 +1,12 @@
 # Topics
 
 Used topics, hooks and endings. Never repeat a topic, hook, story
-or ending.
+or ending. Always record the full file path of each new script.
 
-| Date | Topic | Hook |
-| --- | --- | --- |
-| (before 2026-12-24) | Doorway effect | - |
-| 2026-12-24 | Planning fallacy (Planungsfehler) | Morgen schaffst du alles. Sagt dein Gehirn. |
+| Date | Topic | Hook | File |
+| --- | --- | --- | --- |
+| (before 2026-12-24) | Doorway effect | - | - |
+| 2026-12-24 | Planning fallacy (Planungsfehler) | Morgen schaffst du alles. Sagt dein Gehirn. | scripts/2026-12-24-planungsfehler/brief.md |
 
 ## Queue
 1. Cocktail party effect - many people do NOT notice their name,
