@@ -227,3 +227,17 @@ in 4 categories. Med: use daily one from each category.
 3. Engagement Prompts
 4. Strategy Prompts
 Applied every morning to @kopf.undpsyche planning.
+
+## Reference: @apnara.app breathing (added 2026-12-25)
+- Med: we will also use this for @kopf.undpsyche.
+- Reel https://www.instagram.com/reel/Df2MItmnDN2/
+  (about 23,749,607 views, 320,858 likes when checked):
+  sip breathing / double inhale - three little sips in
+  through the nose, one long slow exhale about 6 seconds,
+  follow the line, loop 5 times for sleep. Safety note:
+  stop if lightheaded.
+- Pillar for us: calm-down breathing and sleep wind-down
+  exercises, animated line/breath visual with character,
+  German voiceover guiding the rhythm, loop-friendly.
+  Educational only, no medical promises, safety note in
+  every caption (stop if dizzy, not a treatment).
