@@ -1,0 +1,53 @@
+# Content queue: German recreations
+
+Source of inspiration: @psychology on Instagram (790 posts, checked
+2026-12-24). Med's plan is to recreate the catalogue in German over time
+for @kopf.und.psyche and Facebook.
+
+Rules for every recreation:
+- Same design language, pacing and audio mood as the reference.
+- Original German script in our own words; never copy captions, video or
+  audio verbatim.
+- Verify every study claim before publishing and cite it in the caption.
+- Skip news/obituary posts and anything we cannot source.
+
+## First batch (from the 20 most recent posts, ordered by performance)
+
+1. Inattentional blindness - why focus makes you miss obvious things.
+   Reference reel: about 1.94M views, 130k likes. Start here.
+2. Marshmallow test and trust - children wait longer when adults keep
+   promises. About 103k views.
+3. Blind spot and yellow dots - your brain fills in what your eyes miss.
+4. Regrets - the three things people regret most.
+5. Anger as a secondary emotion - what sits underneath it.
+6. Kids learn conflict - children copy how adults fight.
+   About 29k views.
+7. The special day that never comes - saving things for later.
+   About 63k views.
+8. Closer than it feels - progress before the breakthrough.
+   About 67k views.
+9. Feelings in the body - where emotions show up physically.
+10. Brain maturity around age 32 - MRI findings on brain wiring.
+11. Racing mind at night - why telling it to stop does not work.
+12. Discipline nobody sees - improving without an audience.
+13. Needing to be understood - validation and self-worth.
+14. Sitting alone at lunch - loneliness versus wanting solitude.
+15. OCD is not tidiness - the "not just right" feeling.
+16. Anxious and avoidant attachment - why the pairing can work.
+17. Fresh starts - why weekly restarts fail.
+18. Men who never cry - hidden distress.
+19. Partners who challenge big ideas - feedback behind success stories.
+
+Skipped: celebrity obituary/news post (not evergreen, not our format).
+
+## Extra references from Med (2026-12-24)
+- @library_of.alexandria - animated talking-character format reference:
+  character presents, bold captions change phrase by phrase with the
+  narration beat, simple cards illustrate each point. Topic example:
+  selective laziness of reasoning (people reject their own argument
+  when told it is a stranger's; 56-58% in experiments).
+- @neuroglobe - brain health / neuroscience script source. Example:
+  your brain is shaped by what you repeat, including identity;
+  about 5.28M views when checked 2026-12-24. Studies cited there to
+  verify before scripting: Hudson et al. 2019; Haehner et al. 2024;
+  Zatorre et al. 2012; Wadlinger & Isaacowitz 2008; Kini et al. 2016.
