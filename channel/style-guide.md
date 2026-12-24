@@ -1,0 +1,35 @@
+# Style guide - Kopf und Psyche
+
+Reference (Med, 2026-12-24): @tonistelk reel
+https://www.instagram.com/reel/DfenRsSIOqZ/ - "10 Claude
+Animation Styles (To Go Viral)", about 1,830,493 views when
+checked. Keep this style reference in the repo and refer to it
+each time a script or video is created.
+
+## The 10 animation styles
+1. Pixel Art - retro game look
+2. ChalkBoard Style - white chalk on green board
+3. Glow Sketch - neon outline on dark
+4. PS2 Style - low-poly 3D
+5. Comic Art - panels with speech bubbles
+6. Flat Vector - clean modern illustration
+7. Minimal Line - simple white lines on dark
+8. CGI Motion - realistic 3D render
+9. Lego Style - brick figure
+10. Explainer 3D - smooth clay-like 3D
+
+## Our house style
+- Default: Flat Vector bear narrator (orange scarf) on dark
+  navy, Poppins captions popping in phrase by phrase, soft
+  German female voiceover, quiet dark music.
+- Variations to try per pillar:
+  - Psychology: Flat Vector or Explainer 3D.
+  - Riddles: Glow Sketch or Minimal Line for the mystery mood,
+    suspects as simple figures, big question mark.
+  - Metaphors: Minimal Line or Glow Sketch, one image building
+    up slowly, memorable line at the end.
+- Every brief's BILDER lines should be written so they can be
+  rendered in the chosen style. Note the chosen style at the
+  top of BILDER, e.g. "Stil: Flat Vector".
+- Original artwork only. The reference is for style direction,
+  never copy its scenes, character or text.
