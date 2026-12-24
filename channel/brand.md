@@ -34,3 +34,21 @@ Folge @kopf.und.psyche, um deinen Kopf besser zu verstehen 🧠
 Studien: [Autoren, Jahr]
 
 #psychologie #aufmerksamkeit #fokus #wahrnehmung #gehirn
+
+## Profile picture and bio (2026-12-24)
+- Profile picture: channel/profile-picture.png (bear with orange
+  scarf on dark navy, matches video narrator).
+- Display name: Kopf und Psyche | Psychologie
+- Instagram bio:
+  🧠 Psychologie, die du im Alltag spürst
+  🎬 Täglich ein neues Reel auf Deutsch
+  👇 Verstehe deinen Kopf besser
+- Facebook short description:
+  Kurze, verständliche Psychologie auf Deutsch – mit Studien
+  belegt und alltagsnah erklärt. Täglich ein neues Video über
+  Aufmerksamkeit, Gewohnheiten, Gefühle und Motivation.
+
+Update 2026-12-25: Med chose the animated female character
+from the reels (brown side ponytail, teal shirt) as the
+profile picture instead of the bear. File:
+channel/profile-picture-character.jpg
