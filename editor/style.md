@@ -44,8 +44,9 @@ everything in the repo to match this style.
 2. Transcribe voiceover with Whisper, word timestamps.
 3. Cut and assemble per style values above.
 4. Word-by-word subtitles, music under voice, graphics.
-5. Export to done/ as draft-v1.mp4 plus edit-notes.md.
-   Check the file yourself, then show Med. Edits in plain
-   words become draft-v2, draft-v3, and so on.
-6. Approved final: post per channel/claude-prompt.md
+5. Export to done/, check the file yourself, then post
+   directly without Med's approval (authorised
+   2026-12-24). Only stop and ask if something is broken
+   or unclear.
+6. Post per channel/claude-prompt.md
    schedule and log in ../published/log.md.
