@@ -217,3 +217,13 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
   effects checked against studies, generic examples only
   (no brand names, channel rule), no manipulation advice
   for sellers; viewer-protection angle.
+
+## Daily prompt categories (Med, 2026-12-25)
+Reference @vdmsocial carousel
+https://www.instagram.com/p/DhNYlOhn4mI/ - 100 Muse prompts
+in 4 categories. Med: use daily one from each category.
+1. Content Ideas
+2. Visual Prompts
+3. Engagement Prompts
+4. Strategy Prompts
+Applied every morning to @kopf.undpsyche planning.
