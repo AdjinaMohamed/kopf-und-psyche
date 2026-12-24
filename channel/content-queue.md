@@ -180,3 +180,23 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
   body does what it does (fidgeting, yawning, goosebumps,
   blinking, hiccups). Original German scripts, every claim
   checked, sources named in caption, no medical advice.
+
+## Reference channel: @declickk_ (added 2026-12-24)
+- Med: add this page and its content to @kopf.undpsyche.
+- Checked 2026-12-24: "Declic", about 21,331 followers,
+  French relatable inner-life psychology. Example reel
+  https://www.instagram.com/reel/DewQJPygjnq/ (about
+  406,700 views): at night you want to change your whole
+  life, in the morning nothing - evening self vs morning
+  self, with a 2-minute action tip.
+- Top recent topics: imagining a character running beside
+  the car (about 281k), imagining sad scenes until you cry
+  (about 251k), wanting someone to notice you are not okay
+  (about 136k), rehearsing your life story alone (about
+  100k), saying no but wanting the invite (about 91k),
+  withdrawing when sad (about 55k), talking to yourself
+  (about 17k).
+- Pillar for us: relatable inner-life moments - "some
+  people..." recognition hooks, gentle explanation, one
+  small practical tip. Original German scripts, claims
+  checked, no diagnosis.
