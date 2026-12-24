@@ -92,3 +92,13 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
 - Pillar for us: original German one-line metaphors with simple
   animation in our bear format. Invent our own images and lines;
   never copy their text, scenes or animations.
+
+## Reference channel: @sucespire (added 2026-12-24)
+- Med: this channel should also be taken into consideration.
+- Example reel https://www.instagram.com/reel/DgRuEkIzs5_/
+  (about 1,485,524 views, 43,531 likes when checked): visual
+  tracking riddle - follow one card/object while it moves,
+  no rewinding, answer in the comments.
+- Pillar variant for us: original German "watch closely"
+  tracking riddles in our bear format (follow the ball, the
+  card, the cup). Invent our own setups; never copy theirs.
