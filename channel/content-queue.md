@@ -125,3 +125,23 @@ Skipped: celebrity obituary/news post (not evergreen, not our format).
   energy, NOT the demeaning or exaggerated framing
   (no "ugly", no gender stereotypes presented as facts,
   no invented percentages).
+
+## Reference channel: @fragscience (added 2026-12-24)
+- Med: same for this page - take the channel and its content
+  into consideration.
+- Checked 2026-12-24: "Frag Science", about 27,673 followers.
+  Example reel https://www.instagram.com/reel/DhUAgzzl6fx/
+  (about 13,501 views): people can smell nervousness -
+  stress sweat vs gym sweat, amygdala response, small study,
+  honest caveats.
+- Top recent topics: perfume preferences vs votes (about
+  269k), woody scents and masculinity (about 244k), dark
+  scents and mystery (about 236k), clean-smell molecule
+  history (about 101k), smelling single (about 32k), smell
+  of rain / geosmin (about 22k), perfumers' trained brains
+  (about 22k), mosquitoes and scent (about 21k).
+- Pillar for us: smell, scent and the brain - how smells
+  affect mood, memory, attraction and first impressions.
+  Original German scripts, study-checked with caveats.
+  No perfume brands or product recommendations in our
+  versions (channel rule: no brands).
