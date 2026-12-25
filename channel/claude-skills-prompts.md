@@ -74,3 +74,15 @@ tasks, fresh agent per task, tests first, review after
 each step. 15 self-activating skills, free, open source,
 one-command install. Evaluate/install for production
 workflows; verify claims before relying on them.
+
+## 9. Free open-source AI video generator (Med, 2026-12-26)
+Reference @ai_afterhoursss reel
+https://www.instagram.com/reel/DgDzdZly1f6/ (about
+692,530 views when checked): free open-source AI video
+generator as a Higgsfield alternative - AI image, lip
+sync, music, run locally (Stable Diffusion, Wan 2.2,
+Flux, Kling, Veo, Sora mentioned). Evaluate for channel
+animation production: quality, licence for commercial
+social use, hardware needs, German lip sync. Verify
+claims and licence before use; original/licensed media
+only.
