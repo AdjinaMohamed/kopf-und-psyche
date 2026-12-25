@@ -31,3 +31,20 @@ Perplexity, Firecrawl, PostHog, Playwright, PlugKit;
 Ponytail, Unslop, Elephant Goldfish, Agent Reach,
 Claude Code Setup, Higgsfield MCP. Connect nothing
 without Med's explicit approval.
+
+## 6. Outlier matrix growth system (Med, 2026-12-25)
+Reference @jayantcreates.ai reel
+https://www.instagram.com/reel/De9EZjEDCNP/ (about 452,786
+views when checked): 0 to 31K followers with Claude.
+1. Build your AI brain: learn niche, audience, voice from
+   past reels before writing.
+2. Watch list of top niche creators, rank reels by outlier
+   score, study only 5x+ outliers.
+3. Outlier matrix: 5 subtopics x 6 viral formats = 30
+   data-backed ideas.
+4. Post 2x/day for 15 days, find the 1-2 winners, next
+   15 days post only those with new hooks.
+Adapted for Kopf und Psyche: subtopics = psychology,
+riddles, metaphors, breathing, relatable inner life;
+formats = talking character, tracking riddle, metaphor
+line, breathing loop, story question, carousel.
