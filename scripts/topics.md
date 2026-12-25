@@ -17,3 +17,5 @@ or ending. Always record the full file path of each new script.
    expectations, not familiarity.
 2. Why other people's mistakes seem bigger than ours - check the
    correct technical term first.
+
+| 2026-12-25 | Atmung: Drei kleine Schlucke Luft (extra post 20:00) | Drei kleine Schlucke Luft, und dein Abend wird leiser. | scripts/2026-12-25-atmung-drei-schlucke/brief.md |
