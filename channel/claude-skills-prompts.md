@@ -62,3 +62,15 @@ works out why, fixes it in the next script.
 Adapted: apply to Kopf und Psyche and Hantel und Haltung
 YouTube Shorts - titles/thumbnails tested, retention
 drop-off analysed weekly, fixes fed into next scripts.
+
+## 8. Superpowers plugin (Med, 2026-12-26)
+Reference @housseinmarques reel
+https://www.instagram.com/reel/DgNXfWlvzK8/ (about
+323,968 views when checked): Superpowers, a Claude Code
+plugin with more GitHub stars than Claude Code itself
+(320,000+ claimed). Claude asks questions first, shows
+its plan in small pieces, splits work into 2-5 minute
+tasks, fresh agent per task, tests first, review after
+each step. 15 self-activating skills, free, open source,
+one-command install. Evaluate/install for production
+workflows; verify claims before relying on them.
