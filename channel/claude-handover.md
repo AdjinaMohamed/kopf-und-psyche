@@ -77,3 +77,8 @@ Everything you need is in this repo: AdjinaMohamed/kopf-und-psyche.
 8. If a script is missing or unclear, skip it, note it in
    the log, use the next. Never invent studies, numbers
    or solutions.
+
+Timing rule (Med, 2026-12-25): if a posting time is
+missed, post immediately when ready instead of waiting
+for the next slot. Never skip a day's video because the
+exact time passed.
