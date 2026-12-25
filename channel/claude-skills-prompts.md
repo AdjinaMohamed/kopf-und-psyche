@@ -48,3 +48,17 @@ Adapted for Kopf und Psyche: subtopics = psychology,
 riddles, metaphors, breathing, relatable inner life;
 formats = talking character, tracking riddle, metaphor
 line, breathing loop, story question, carousel.
+
+## 7. YouTube channel skills (Med, 2026-12-26)
+Reference @pedrambuilds reel
+https://www.instagram.com/reel/Dg8vemVyLvN/ (about
+3,073,604 views when checked): Claude runs your YouTube
+channel with 12 YouTube skills - script, 10 titles from
+30 proven formulas, 3 thumbnails to test, long video to
+5 Shorts, comment replies, description with chapters for
+search. Connect Google Chrome so Claude opens YouTube
+Studio, finds the exact second viewers stop watching,
+works out why, fixes it in the next script.
+Adapted: apply to Kopf und Psyche and Hantel und Haltung
+YouTube Shorts - titles/thumbnails tested, retention
+drop-off analysed weekly, fixes fed into next scripts.
