@@ -89,3 +89,7 @@ the same script twice; check published/ first.
 ## Daily report
 After the last post of the day, report: which scripts were
 posted, the links, and anything skipped or failed.
+
+Character rule (Med, 2026-12-26): the same character
+in every video of this page, consistent look; and a
+different character for every page/channel.
