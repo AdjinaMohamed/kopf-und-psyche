@@ -253,3 +253,7 @@ Applied every morning to @kopf.undpsyche planning.
 - Reference reel https://www.instagram.com/reel/Dg-hPQEqjSy/
   (Med, 2026-12-26): use what is in this video as
   model/reference for production. Original content only.
+
+- Reference reel https://www.instagram.com/reel/Df-1l_4AtdF/
+  (Med, 2026-12-26, Verstandia; topic to check when
+  Instagram access restored). Original German only.
