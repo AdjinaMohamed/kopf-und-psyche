@@ -20,3 +20,9 @@ or ending. Always record the full file path of each new script.
    correct technical term first.
 
 | 2026-12-25 | Atmung: Drei kleine Schlucke Luft (extra post 20:00) | Drei kleine Schlucke Luft, und dein Abend wird leiser. | scripts/2026-12-25-atmung-drei-schlucke/brief.md |
+| 2026-12-27 | Fundamental attribution error (Attributionsfehler) | Jemand drängelt sich vor, und du denkst sofort: Was für ein egoistischer Mensch! | scripts/2026-12-27-attributionsfehler/brief.md |
+| 2026-12-27 | Riddle (classic logic): mislabelled boxes | Drei Kisten stehen vor dir: Äpfel, Orangen und Gemischt. Aber jedes Schild ist falsch! | scripts/2026-12-27-raetsel-falsche-schilder/brief.md |
+| 2026-12-27 | Metaphor: lighthouse | Du willst alles gleichzeitig schaffen und fühlst dich wie ein Schiff im Sturm. | scripts/2026-12-27-metapher-leuchtturm/brief.md |
+| 2026-12-28 | Interrupted tasks / resumption (Ovsiankina) | Du legst eine Aufgabe weg, aber sie lässt dich nicht los. | scripts/2026-12-28-unterbrochene-aufgabe/brief.md |
+| 2026-12-28 | Riddle (classic logic): two guards | Zwei Türen, nur eine führt hinaus. | scripts/2026-12-28-raetsel-zwei-waechter/brief.md |
+| 2026-12-28 | Metaphor: backpack stones | Du trägst Sorgen, alte Fehler und fremde Erwartungen wie Steine in einem Rucksack. | scripts/2026-12-28-metapher-rucksack/brief.md |
