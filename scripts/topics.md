@@ -11,11 +11,10 @@ or ending. Always record the full file path of each new script.
 | 2026-12-25 | Cocktail party effect (Cocktailparty-Effekt) | Dein Name ist leiser, als du denkst. | scripts/2026-12-25-cocktailparty-effekt/brief.md |
 | 2026-12-25 | Riddle (tracking): golden marble under cups | Diese goldene Murmel wechselt viermal den Platz. | scripts/2026-12-25-raetsel-goldene-murmel/brief.md |
 | 2026-12-25 | Metaphor: one plank a day (Brett-Brücke) | Du stehst am Fluss und wartest auf eine Brücke. | scripts/2026-12-25-metapher-brett-bruecke/brief.md |
+| 2026-12-26 | Return trip effect (Rückweg-Effekt) | Der Rückweg lügt über die Zeit. | scripts/2026-12-26-rueckweg-effekt/brief.md |
 
 ## Queue
-1. Return trip effect (van de Ven et al., 2011) - cause is wrong
-   expectations, not familiarity.
-2. Why other people's mistakes seem bigger than ours - check the
+1. Why other people's mistakes seem bigger than ours - check the
    correct technical term first.
 
 | 2026-12-25 | Atmung: Drei kleine Schlucke Luft (extra post 20:00) | Drei kleine Schlucke Luft, und dein Abend wird leiser. | scripts/2026-12-25-atmung-drei-schlucke/brief.md |
