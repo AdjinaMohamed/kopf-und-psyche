@@ -241,3 +241,11 @@ Applied every morning to @kopf.undpsyche planning.
   German voiceover guiding the rhythm, loop-friendly.
   Educational only, no medical promises, safety note in
   every caption (stop if dizzy, not a treatment).
+
+- @neuroglobe reel https://www.instagram.com/reel/DhRh4kGtHzw/
+  (about 2,089,404 views when checked, 2026-12-26):
+  anterior mid-cingulate cortex, effort/determination,
+  exercise and superagers. Sources listed in caption
+  (Touroutoglou 2020, Parvizi 2013, Colcombe 2006,
+  Sun 2016, Harrison 2012) - verify before use.
+  Original German script.
