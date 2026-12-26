@@ -52,3 +52,10 @@ Update 2026-12-25: Med chose the animated female character
 from the reels (brown side ponytail, teal shirt) as the
 profile picture instead of the bear. File:
 channel/profile-picture-character.jpg
+
+## Rename (Med, 2026-12-26)
+New name: Verstandia (@verstandia, one word, checked
+unique, handle free when checked). Formerly Kopf und
+Psyche. Rename Instagram handle, Facebook page, GitHub
+repo kopf-und-psyche -> verstandia, update bio/hashtags
+#verstandia. Character stays same animated girl.
