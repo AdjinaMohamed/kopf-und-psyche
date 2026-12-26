@@ -13,6 +13,7 @@ or ending. Always record the full file path of each new script.
 | 2026-12-25 | Metaphor: one plank a day (Brett-Brücke) | Du stehst am Fluss und wartest auf eine Brücke. | scripts/2026-12-25-metapher-brett-bruecke/brief.md |
 | 2026-12-26 | Return trip effect (Rückweg-Effekt) | Der Rückweg lügt über die Zeit. | scripts/2026-12-26-rueckweg-effekt/brief.md |
 | 2026-12-26 | Riddle (classic logic): greenhouse switches and bulbs | Du darfst nur ein einziges Mal hineingehen. | scripts/2026-12-26-raetsel-gewaechshaus-schalter/brief.md |
+| 2026-12-26 | Metaphor: seed and roots (Samen-Wurzeln) | Du hast einen Samen gepflanzt und gräbst ihn jeden Morgen wieder aus. | scripts/2026-12-26-metapher-samen-wurzeln/brief.md |
 
 ## Queue
 1. Why other people's mistakes seem bigger than ours - check the
