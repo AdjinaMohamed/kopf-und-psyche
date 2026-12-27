@@ -26,3 +26,6 @@ or ending. Always record the full file path of each new script.
 | 2026-12-28 | Interrupted tasks / resumption (Ovsiankina) | Du legst eine Aufgabe weg, aber sie lässt dich nicht los. | scripts/2026-12-28-unterbrochene-aufgabe/brief.md |
 | 2026-12-28 | Riddle (classic logic): two guards | Zwei Türen, nur eine führt hinaus. | scripts/2026-12-28-raetsel-zwei-waechter/brief.md |
 | 2026-12-28 | Metaphor: backpack stones | Du trägst Sorgen, alte Fehler und fremde Erwartungen wie Steine in einem Rucksack. | scripts/2026-12-28-metapher-rucksack/brief.md |
+| 2026-12-29 | Marshmallow test and trust (Kidd et al.) | Ein Kind sitzt vor einem Marshmallow. | scripts/2026-12-29-marshmallow-vertrauen/brief.md |
+| 2026-12-29 | Riddle (classic logic): eight coins, two weighings | Acht Münzen liegen vor dir. | scripts/2026-12-29-raetsel-acht-muenzen/brief.md |
+| 2026-12-29 | Metaphor: compass, not map | Du stehst im Nebel und willst den ganzen Weg sehen. | scripts/2026-12-29-metapher-kompass/brief.md |
