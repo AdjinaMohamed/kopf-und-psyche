@@ -86,3 +86,9 @@ animation production: quality, licence for commercial
 social use, hardware needs, German lip sync. Verify
 claims and licence before use; original/licensed media
 only.
+
+## 10. Claude Code video tools (@trywithdeya, 2026-12-27)
+5 free open-source tools, install once with one prompt:
+Video Vision, GSAP Skills, Motion Skills, Claude Mem,
+Impeccable. Verify each repo/licence before installing;
+test German 9:16 video before production use.
