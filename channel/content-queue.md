@@ -257,3 +257,8 @@ Applied every morning to @kopf.undpsyche planning.
 - Reference reel https://www.instagram.com/reel/Df-1l_4AtdF/
   (Med, 2026-12-26, Verstandia; topic to check when
   Instagram access restored). Original German only.
+
+- @rep.minds reel https://www.instagram.com/reel/DhcrCQkI3BJ/
+  (about 7,370,454 views, 2026-12-28): left/right/clap
+  coordination challenge, rank broke you. Riddle/attention
+  pillar, original German.
