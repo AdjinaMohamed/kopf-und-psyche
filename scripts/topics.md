@@ -29,3 +29,6 @@ or ending. Always record the full file path of each new script.
 | 2026-12-29 | Marshmallow test and trust (Kidd et al.) | Ein Kind sitzt vor einem Marshmallow. | scripts/2026-12-29-marshmallow-vertrauen/brief.md |
 | 2026-12-29 | Riddle (classic logic): eight coins, two weighings | Acht Münzen liegen vor dir. | scripts/2026-12-29-raetsel-acht-muenzen/brief.md |
 | 2026-12-29 | Metaphor: compass, not map | Du stehst im Nebel und willst den ganzen Weg sehen. | scripts/2026-12-29-metapher-kompass/brief.md |
+| 2026-12-30 | Inattentional blindness (Simons & Chabris) | Zähle die Pässe der weißen Mannschaft. | scripts/2026-12-30-aufmerksamkeitsblindheit/brief.md |
+| 2026-12-30 | Riddle (logic): four cards A K 4 7 | Vier Karten liegen vor dir: A, K, 4 und 7. | scripts/2026-12-30-raetsel-vier-karten/brief.md |
+| 2026-12-30 | Metaphor: lake, stop stirring | Dein Kopf ist trüb wie ein See nach dem Sturm. | scripts/2026-12-30-metapher-see/brief.md |
