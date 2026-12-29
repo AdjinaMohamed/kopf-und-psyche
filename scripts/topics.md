@@ -32,3 +32,6 @@ or ending. Always record the full file path of each new script.
 | 2026-12-30 | Inattentional blindness (Simons & Chabris) | Zähle die Pässe der weißen Mannschaft. | scripts/2026-12-30-aufmerksamkeitsblindheit/brief.md |
 | 2026-12-30 | Riddle (logic): four cards A K 4 7 | Vier Karten liegen vor dir: A, K, 4 und 7. | scripts/2026-12-30-raetsel-vier-karten/brief.md |
 | 2026-12-30 | Metaphor: lake, stop stirring | Dein Kopf ist trüb wie ein See nach dem Sturm. | scripts/2026-12-30-metapher-see/brief.md |
+| 2026-12-31 | Fresh start effect (Neustart-Effekt, Dai et al.) | Montagmorgen, und plötzlich willst du alles ändern. | scripts/2026-12-31-neustart-effekt/brief.md |
+| 2026-12-31 | Riddle (logic): two ropes, 45 minutes | Zwei Seile liegen vor dir. | scripts/2026-12-31-raetsel-zwei-seile/brief.md |
+| 2026-12-31 | Metaphor: stone in the shoe | Ein kleiner Stein im Schuh. | scripts/2026-12-31-metapher-stein-im-schuh/brief.md |
