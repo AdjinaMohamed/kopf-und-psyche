@@ -35,3 +35,6 @@ or ending. Always record the full file path of each new script.
 | 2026-12-31 | Fresh start effect (Neustart-Effekt, Dai et al.) | Montagmorgen, und plötzlich willst du alles ändern. | scripts/2026-12-31-neustart-effekt/brief.md |
 | 2026-12-31 | Riddle (logic): two ropes, 45 minutes | Zwei Seile liegen vor dir. | scripts/2026-12-31-raetsel-zwei-seile/brief.md |
 | 2026-12-31 | Metaphor: stone in the shoe | Ein kleiner Stein im Schuh. | scripts/2026-12-31-metapher-stein-im-schuh/brief.md |
+| 2027-01-01 | Spotlight effect (Gilovich et al.) | Du betrittst einen Raum, Fleck auf dem Shirt. | scripts/2027-01-01-spotlight-effekt/brief.md |
+| 2027-01-01 | Riddle (logic): 5L and 3L jugs, 4 litres | Zwei Krüge stehen vor dir. | scripts/2027-01-01-raetsel-wasserkruege/brief.md |
+| 2027-01-01 | Metaphor: set the sail | Du sitzt im Boot und wartest auf den perfekten Wind. | scripts/2027-01-01-metapher-segel-setzen/brief.md |
