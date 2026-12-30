@@ -35,6 +35,9 @@ or ending. Always record the full file path of each new script.
 | 2026-12-31 | Fresh start effect (Neustart-Effekt, Dai et al.) | Montagmorgen, und plötzlich willst du alles ändern. | scripts/2026-12-31-neustart-effekt/brief.md |
 | 2026-12-31 | Riddle (logic): two ropes, 45 minutes | Zwei Seile liegen vor dir. | scripts/2026-12-31-raetsel-zwei-seile/brief.md |
 | 2026-12-31 | Metaphor: stone in the shoe | Ein kleiner Stein im Schuh. | scripts/2026-12-31-metapher-stein-im-schuh/brief.md |
-| 2027-01-01 | Spotlight effect (Gilovich et al.) | Du betrittst einen Raum, Fleck auf dem Shirt. | scripts/2027-01-01-spotlight-effekt/brief.md |
-| 2027-01-01 | Riddle (logic): 5L and 3L jugs, 4 litres | Zwei Krüge stehen vor dir. | scripts/2027-01-01-raetsel-wasserkruege/brief.md |
-| 2027-01-01 | Metaphor: set the sail | Du sitzt im Boot und wartest auf den perfekten Wind. | scripts/2027-01-01-metapher-segel-setzen/brief.md |
+| superseded (was 2027-01-01 generic, replaced by Neujahr slate, topic free for later) | Spotlight effect (Gilovich et al.) | Du betrittst einen Raum, Fleck auf dem Shirt. | scripts/2027-01-01-spotlight-effekt/brief.md |
+| superseded (was 2027-01-01 generic, replaced by Neujahr slate, topic free for later) | Riddle (logic): 5L and 3L jugs, 4 litres | Zwei Krüge stehen vor dir. | scripts/2027-01-01-raetsel-wasserkruege/brief.md |
+| superseded (was 2027-01-01 generic, replaced by Neujahr slate, topic free for later) | Metaphor: set the sail | Du sitzt im Boot und wartest auf den perfekten Wind. | scripts/2027-01-01-metapher-segel-setzen/brief.md |
+| 2027-01-01 | Neujahr: approach vs avoidance resolutions (Oscarsson et al.) | Neujahr, neuer Vorsatz, aber bitte ohne Verbot. | scripts/2027-01-01-nicht-weniger-mehr-davon/brief.md |
+| 2027-01-01 | Neujahr riddle (calendar logic): same weekday start/end | Ein Jahr beginnt an einem Freitag. | scripts/2027-01-01-raetsel-kalender-gleicher-wochentag/brief.md |
+| 2027-01-01 | Neujahr metaphor: new chapter, new story | Mitternacht, neues Jahr, neue Seite. | scripts/2027-01-01-metapher-neues-kapitel/brief.md |
