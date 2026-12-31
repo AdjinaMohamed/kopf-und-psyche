@@ -41,3 +41,6 @@ or ending. Always record the full file path of each new script.
 | 2027-01-01 | Neujahr: approach vs avoidance resolutions (Oscarsson et al.) | Neujahr, neuer Vorsatz, aber bitte ohne Verbot. | scripts/2027-01-01-nicht-weniger-mehr-davon/brief.md |
 | 2027-01-01 | Neujahr riddle (calendar logic): same weekday start/end | Ein Jahr beginnt an einem Freitag. | scripts/2027-01-01-raetsel-kalender-gleicher-wochentag/brief.md |
 | 2027-01-01 | Neujahr metaphor: new chapter, new story | Mitternacht, neues Jahr, neue Seite. | scripts/2027-01-01-metapher-neues-kapitel/brief.md |
+| 2027-01-02 | Choice overload / jam study (Iyengar & Lepper) | 24 Sorten Marmelade locken dich an. | scripts/2027-01-02-auswahl-marmelade/brief.md |
+| 2027-01-02 | Riddle (logic): snail in the well | Eine Schnecke sitzt unten in einem Brunnen. | scripts/2027-01-02-raetsel-schnecke-brunnen/brief.md |
+| 2027-01-02 | Metaphor: clean the window | Du schaust durch ein schmutziges Fenster und denkst: Draußen ist alles grau. | scripts/2027-01-02-metapher-fenster-putzen/brief.md |
