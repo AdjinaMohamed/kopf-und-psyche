@@ -44,3 +44,6 @@ or ending. Always record the full file path of each new script.
 | 2027-01-02 | Choice overload / jam study (Iyengar & Lepper) | 24 Sorten Marmelade locken dich an. | scripts/2027-01-02-auswahl-marmelade/brief.md |
 | 2027-01-02 | Riddle (logic): snail in the well | Eine Schnecke sitzt unten in einem Brunnen. | scripts/2027-01-02-raetsel-schnecke-brunnen/brief.md |
 | 2027-01-02 | Metaphor: clean the window | Du schaust durch ein schmutziges Fenster und denkst: Draußen ist alles grau. | scripts/2027-01-02-metapher-fenster-putzen/brief.md |
+| 2027-01-03 | Mere exposure effect (Zajonc) | Ein fremdes Wort klingt plötzlich nett. | scripts/2027-01-03-mere-exposure-effekt/brief.md |
+| 2027-01-03 | Riddle (logic): nine balls, one heavier, two weighings | Neun gleiche Kugeln liegen vor dir. | scripts/2027-01-03-raetsel-neun-kugeln/brief.md |
+| 2027-01-03 | Metaphor: tuning a radio, find your station | Dein Kopf rauscht wie ein altes Radio. | scripts/2027-01-03-metapher-radio-sender/brief.md |
